@@ -1,0 +1,13 @@
+# VS Code extensions
+.vscode/extensions/
+
+# Java compiled files
+*.class
+
+# Build folders
+bin/
+out/
+target/
+
+# IntelliJ
+.idea/
